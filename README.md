@@ -6,7 +6,7 @@ This repository environment) for developing, demonstrating and comparing projr t
 
 For more information, please contact:
 - Miguel Rodo:
-  - miguel.rodo@uct.ac.za
+  - miguel.rodo@outlook.com
 - :
   - 
 
